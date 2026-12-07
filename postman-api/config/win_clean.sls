@@ -3,7 +3,6 @@
 
 {#- Get the `tplroot` from `tpldir` #}
 {%- set tplroot = tpldir.split('/')[0] %}
-{%- from tplroot ~ "/map.jinja" import mapdata as postman_api with context %}
 {%- set image_execution_options_reg =
     'HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\'
     ~ 'Image File Execution Options\\Postman.exe' %}
