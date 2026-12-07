@@ -4,7 +4,7 @@ It is primarily expected that this formula will be used to install the "latest a
 
 ## Identifying available point-releases
 
-To grab an exhustive list of available Postman versions, execute:
+To grab an exhaustive list of available Postman versions, execute:
 
 ```bash
 $ curl -sL "https://dl.pstmn.io/changelog?channel=stable&platform=linux" | \
@@ -21,7 +21,7 @@ As mentioned in the main README file's notes for Linux, RHEL 9 distros require a
 To fetch an arbitrary Postman version from the Vendor's download-service, you will need to construct an appropriate URL path. The general URL path will look like:
 
 ```
-    https://dl.pstmn.io/download/version/<VERSION>/<PLATFORM>'
+    https://dl.pstmn.io/download/version/<VERSION>/<PLATFORM>
 ```
 
 * The value of `<VERSION>` is as taken from the list output from the BASH scriptlet in the preceding, "Identifying available point-releases", section.

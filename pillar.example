@@ -47,6 +47,7 @@ postman-api:
 
     # The fully qualified URI source pointing to the target install archive.
     # Can point to the public CDN or an internally hosted mirror repository.
+    # The example value is the EL9 (RHEL 9 and derivatives) download URI.
     download_uri: 'https://dl.pstmn.io/download/version/10.24.26/linux64'
 
     # The internal name designation used for formula mapping identification.

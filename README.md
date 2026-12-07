@@ -10,7 +10,7 @@ This formula is able to install the Postman API utility on Linux[^1] and Windows
 * Sites whose installation-targets won't be able to reach the Postman API product's "Downloads" page will need to self-host copies of the desired content.
 * Sites that wish to use a specific version of the Postman API will need to target that content
 
-Targeting specific versions of the Postman API or local copies of the install-archives can be directed to do so by adding appropriate content to the formula's associated Pillar-data (see this projct's [pillar.example](pillar.example) file for guidance).
+Targeting specific versions of the Postman API or local copies of the install-archives can be directed to do so by adding appropriate content to the formula's associated Pillar-data (see this project's [pillar.example](pillar.example) file for guidance).
 
 
 ## Available states
@@ -28,7 +28,7 @@ Executes the `package` and `config` states to install and configure the Postman 
 
 ### postman-api.clean
 
-Executes the `package` and `config` states' `clean` actions to fully uninstall the Postman API and remove previously-installed browser policy-configs (and, on Windows, associated registry entries)
+Executes the `package` and `config` states' `clean` actions to fully uninstall the Postman API (and, on Windows, remove associated registry entries)
 
 ### postman-api.package
 
@@ -36,7 +36,7 @@ Executes _just_ the `package` state to install the Postman API package.
 
 ### postman-api.package.clean
 
-Executes _just_ the `package.clean` state to uninstall the Postman API package.
+Executes the `config.clean` state, then removes the Postman API package files.
 
 ### postman-api.config
 
@@ -44,7 +44,7 @@ Executes _just_ the `config` state to install/configure the Postman API client-c
 
 ### postman-api.config.clean
 
-Executes _just_ the `config` state to uninstall the Postman API client-configuration (etc.) files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
+Executes _just_ the `config.clean` state to uninstall the Postman API client-configuration (etc.) files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
 
 ## Compatibility Notes:
 
