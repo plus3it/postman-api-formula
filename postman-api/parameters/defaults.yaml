@@ -19,5 +19,4 @@ values:
     download_uri: ''
     name: 'postman-api'
     version: 'latest'
-  service: {}
 ...

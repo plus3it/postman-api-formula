@@ -17,7 +17,7 @@ jobs:
         salt_state:
           - postman-api
         salt_pillar_root:
-          - ./tests/pillar/test-linux-main
+          - ./tests/pillar/postman-api
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
@@ -34,7 +34,7 @@ jobs:
         salt_state:
           - postman-api
         salt_pillar_root:
-          - ./tests/pillar/test-postman-api
+          - ./tests/pillar/postman-api
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
